@@ -14,8 +14,8 @@
     };
 
     # ---- Update these two values when a new release comes out ----------
-    version = "2.5.0";
-    hash = "sha256-hWLcr5BuOJYDxIxWWDTr9saKEr74LjM5VTodd4nKPIk=";
+    version = "2.6.0";
+    hash = "sha256-o18HiVzVPT8sSBheB9VhomWjfeKEyAwx6zZH+SKx5HM=";
     # ---------------------------------------------------------------------
 
     pname = "finals-id-companion";
